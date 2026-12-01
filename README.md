@@ -47,6 +47,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Shopify App Store](https://apps.shopify.com/) — Official marketplace for Shopify apps.
 - [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing) — Email marketing automation for Shopify.
+- [Onyxcine Catalog](https://onyxcine.com/catalog) — Browser-based Shopify CSV pre-flight validator, auto-fixer, and supplier feed diff utility.
 
 ## Development Tools
 
