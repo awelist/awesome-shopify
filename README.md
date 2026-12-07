@@ -47,6 +47,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Shopify App Store](https://apps.shopify.com/) — Official marketplace for Shopify apps.
 - [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing) — Email marketing automation for Shopify.
+- [Skein](https://apps.shopify.com/skein) — Lets yarn shops sell pattern kits by size and colour using the same yarn inventory they sell by the ball.
 
 ## Development Tools
 
