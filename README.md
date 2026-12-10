@@ -53,6 +53,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Shopify CLI](https://shopify.dev/docs/apps/tools/cli) — Command-line tool for Shopify development.
 - [Theme Kit](https://shopify.dev/docs/themes/tools/theme-kit) — Tool for developing Shopify themes locally.
 - [Shopify Polaris](https://polaris.shopify.com/) — Shopify's design system for building Shopify apps.
+- [Variant Shift](https://developer-release-checks.peakedart9.chatgpt.site/variant-shift/) — Preview how changing a Shopify product option can affect a variant with the same SKU.
 
 ## APIs & SDKs
 
