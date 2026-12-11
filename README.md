@@ -45,6 +45,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Apps & Plugins
 
+- [CalcDial](https://calcdial.com/) - Free Shopify profit calculator showing payment processing and transaction fees per sale, no sign-up.
 - [Shopify App Store](https://apps.shopify.com/) — Official marketplace for Shopify apps.
 - [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing) — Email marketing automation for Shopify.
 
