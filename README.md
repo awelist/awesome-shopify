@@ -70,6 +70,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Shopify SEO Guide](https://www.shopify.com/blog/seo-checklist) — Shopify’s official SEO checklist.
 - [Privy](https://apps.shopify.com/privy) — Shopify app for pop-ups and email marketing.
+- [RedirectSift](https://redirectsift.vercel.app/redirect-map-checker) — Compare approved Shopify redirect destinations with the final URLs in a Screaming Frog export.
 - [Shogun Page Builder](https://apps.shopify.com/shogun) — Visual page builder for Shopify.
 
 ## Analytics & Optimization
