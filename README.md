@@ -70,6 +70,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Marketing & SEO
 
 - [Shopify SEO Guide](https://www.shopify.com/blog/seo-checklist) — Shopify’s official SEO checklist.
+- [MaxGrowth Answers](https://maxgrowth.ai/geo/) — Free cross-engine AI search visibility audit across ChatGPT, Perplexity, Gemini, Claude, DeepSeek, and Chinese AI engines for ecommerce stores.
 - [Privy](https://apps.shopify.com/privy) — Shopify app for pop-ups and email marketing.
 - [Shogun Page Builder](https://apps.shopify.com/shogun) — Visual page builder for Shopify.
 
