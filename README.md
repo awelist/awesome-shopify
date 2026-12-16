@@ -45,6 +45,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Apps & Plugins
 
+- [Cart Recall](https://apps.shopify.com/cart-recall) — Sends Shopify invoice emails for eligible abandoned checkouts after a merchant-selected delay.
 - [Shopify App Store](https://apps.shopify.com/) — Official marketplace for Shopify apps.
 - [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing) — Email marketing automation for Shopify.
 
