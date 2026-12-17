@@ -63,6 +63,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Tutorials & Learning
 
+- [Feedproof Shopify CSV import error reference](https://feedproof-errors.vercel.app/) — Free reference with one page for each of nine Shopify product CSV import errors: cause, example row and fix. No account needed.
 - [Shopify Academy](https://www.shopify.com/learn) — Free courses on e-commerce and Shopify.
 - [Shopify YouTube Channel](https://www.youtube.com/user/shopify) — Video guides and tutorials.
 - [Shopify Community Tutorials](https://community.shopify.com/c/shopify-design/ct-p/ecommerce-design) — Community-contributed design and development tips.
@@ -93,7 +94,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
   
 ## Contribute
 
-Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
+Contributions are welcome. Please ensure your submission fully follows the requirements outlined in
+[`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
 
 Pull requests that do not adhere to the contribution guidelines may be closed.
 
