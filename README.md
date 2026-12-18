@@ -63,6 +63,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Tutorials & Learning
 
+- [Accessibility Evidence Checklist](https://accessibility-evidence.netlify.app/) — Free checklist for recording accessibility checks, findings, fixes and retests for online stores.
 - [Shopify Academy](https://www.shopify.com/learn) — Free courses on e-commerce and Shopify.
 - [Shopify YouTube Channel](https://www.youtube.com/user/shopify) — Video guides and tutorials.
 - [Shopify Community Tutorials](https://community.shopify.com/c/shopify-design/ct-p/ecommerce-design) — Community-contributed design and development tips.
