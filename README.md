@@ -72,6 +72,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Shopify SEO Guide](https://www.shopify.com/blog/seo-checklist) — Shopify’s official SEO checklist.
 - [Privy](https://apps.shopify.com/privy) — Shopify app for pop-ups and email marketing.
 - [Shogun Page Builder](https://apps.shopify.com/shogun) — Visual page builder for Shopify.
+- [New Shopify Stores by Month](https://realdatahq.com/reports/new-shopify-stores-by-month) — Shopify stores first seen in HTTP Archive's crawl each month and confirmed on Shopify (92,929 in December 2026), with a paid monthly CSV of the new stores ($19 a month).
 
 ## Analytics & Optimization
 
