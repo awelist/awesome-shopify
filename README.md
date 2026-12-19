@@ -47,6 +47,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Shopify App Store](https://apps.shopify.com/) — Official marketplace for Shopify apps.
 - [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing) — Email marketing automation for Shopify.
+- [SnapShrink Shopify Product Photo Resizer](https://snapshrink-tools.pages.dev/resize-image-for-shopify-product-page) — Free browser-based resizer that exports Shopify product photos at 2048 × 2048 px (square, JPEG 90%) in batches of up to 60, with nothing uploaded.
 
 ## Development Tools
 
