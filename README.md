@@ -47,6 +47,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Shopify App Store](https://apps.shopify.com/) — Official marketplace for Shopify apps.
 - [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing) — Email marketing automation for Shopify.
+- [ReturnHQ](https://apps.shopify.com/rank-eease) — Returns and exchanges for Shopify stores in India, with courier pickups and cash on delivery refunds.
 
 ## Development Tools
 
