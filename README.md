@@ -77,6 +77,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Google Analytics for Shopify](https://help.shopify.com/en/manual/reports-and-analytics/google-analytics) — Integration guide for Google Analytics.
 - [Hotjar](https://www.hotjar.com/) — Heatmaps and session recording tools.
+- [Marginly](https://marginly.acebiomedlabs.com/) — Free browser calculator for profit per order after platform, payment and shipping fees, plus break-even ROAS, CPA and CPC for Shopify stores.
 
 ## Communities & Forums
 
