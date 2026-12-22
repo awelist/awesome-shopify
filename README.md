@@ -47,6 +47,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Shopify App Store](https://apps.shopify.com/) — Official marketplace for Shopify apps.
 - [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing) — Email marketing automation for Shopify.
+- [Zybric Wholesale Tiers & MOQ](https://apps.shopify.com/zybric-wholesale-tiers-moq) — Server-side tag-based wholesale pricing tiers, per-SKU MOQs, and case-pack checkout enforcement via native Shopify Functions (works with Shop Pay and Buy Now, zero theme code).
 
 ## Development Tools
 
