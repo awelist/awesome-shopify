@@ -73,6 +73,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Shopify SEO Guide](https://www.shopify.com/blog/seo-checklist) — Shopify’s official SEO checklist.
 - [Privy](https://apps.shopify.com/privy) — Shopify app for pop-ups and email marketing.
 - [Shogun Page Builder](https://apps.shopify.com/shogun) — Visual page builder for Shopify.
+- [FeedRescue](https://feedrescue.hostpilote.com/) - Free browser upload diagnostic for Google Shopping style product feeds (CSV, TSV, RSS/Atom XML) that flags invalid GTIN check digits, price formats, availability values and duplicate IDs. The repaired export is a paid one-time download.
 
 ## Analytics & Optimization
 
