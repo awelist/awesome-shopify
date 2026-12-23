@@ -45,6 +45,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Apps & Plugins
 
+- [CalcDial](https://calcdial.com/) - Free Shopify profit calculator showing payment processing, sales tax and transaction fees per sale, no sign-up.
 - [Shopify App Store](https://apps.shopify.com/) — Official marketplace for Shopify apps.
 - [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing) — Email marketing automation for Shopify.
 
@@ -53,6 +54,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Shopify CLI](https://shopify.dev/docs/apps/tools/cli) — Command-line tool for Shopify development.
 - [Theme Kit](https://shopify.dev/docs/themes/tools/theme-kit) — Tool for developing Shopify themes locally.
 - [Shopify Polaris](https://polaris.shopify.com/) — Shopify's design system for building Shopify apps.
+- [Variant Shift](https://github.com/vova12345678910/variant-shift-shopify-csv) — Find repeated SKUs in Shopify exports with either the SKU or Variant SKU header.
 
 ## APIs & SDKs
 
@@ -62,6 +64,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Tutorials & Learning
 
+- [Kit: Shopify catalog import readback guide](https://kit.chcbz.net/collections/commerce/variant-media-and-catalog-prices.html) — Worked checks for variant image assignments, market prices, shipping flags, and storefront visibility after an import.
 - [Shopify Academy](https://www.shopify.com/learn) — Free courses on e-commerce and Shopify.
 - [Shopify YouTube Channel](https://www.youtube.com/user/shopify) — Video guides and tutorials.
 - [Shopify Community Tutorials](https://community.shopify.com/c/shopify-design/ct-p/ecommerce-design) — Community-contributed design and development tips.
