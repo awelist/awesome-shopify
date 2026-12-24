@@ -65,6 +65,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Kit: Shopify catalog import readback guide](https://kit.chcbz.net/collections/commerce/variant-media-and-catalog-prices.html) — Worked checks for variant image assignments, market prices, shipping flags, and storefront visibility after an import.
 - [Shopify Academy](https://www.shopify.com/learn) — Free courses on e-commerce and Shopify.
+- [Shopify Product Page Copy Checklist](https://khancopyx.com/resources/shopify-product-page-copy-checklist) — A free, printable 29-point checklist for reviewing product page copy: title, opening lines, benefits, objections, proof, shipping and returns, and the call to action on mobile.
 - [Shopify YouTube Channel](https://www.youtube.com/user/shopify) — Video guides and tutorials.
 - [Shopify Community Tutorials](https://community.shopify.com/c/shopify-design/ct-p/ecommerce-design) — Community-contributed design and development tips.
 
