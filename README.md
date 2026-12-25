@@ -73,6 +73,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Shopify SEO Guide](https://www.shopify.com/blog/seo-checklist) — Shopify’s official SEO checklist.
 - [Privy](https://apps.shopify.com/privy) — Shopify app for pop-ups and email marketing.
 - [Shogun Page Builder](https://apps.shopify.com/shogun) — Visual page builder for Shopify.
+- [Verpeak for Shopify](https://verpeak.com/for/shopify) — AI Shopping visibility, SKU price-drift checks, `Product`/`Offer` JSON-LD, and `robots.txt.liquid` snippets for Shopify stores.
 
 ## Analytics & Optimization
 
