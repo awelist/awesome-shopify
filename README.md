@@ -54,6 +54,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Theme Kit](https://shopify.dev/docs/themes/tools/theme-kit) — Tool for developing Shopify themes locally.
 - [Shopify Polaris](https://polaris.shopify.com/) — Shopify's design system for building Shopify apps.
 - [Variant Shift](https://github.com/vova12345678910/variant-shift-shopify-csv) — Find repeated SKUs in Shopify exports with either the SKU or Variant SKU header.
+- [Shopify DNS Checker](https://aisellerlab.com/tools/shopify-dns-checker/) — Free web tool that checks a domain's A, AAAA, www CNAME, CAA and DNSSEC records against Shopify's documented connection settings.
 
 ## APIs & SDKs
 
