@@ -1,4 +1,3 @@
-
 # Awesome Shopify [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
 
 [![DOI](https://zenodo.org/badge/1021697017.svg)](https://doi.org/10.5281/zenodo.19681627) <br />
