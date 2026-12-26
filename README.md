@@ -78,6 +78,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Google Analytics for Shopify](https://help.shopify.com/en/manual/reports-and-analytics/google-analytics) — Integration guide for Google Analytics.
 - [Hotjar](https://www.hotjar.com/) — Heatmaps and session recording tools.
+- [Shopify Fee Calculator](https://ebay-fee-calculator-xi.vercel.app/shopify-fee-calculator.html) — Free, no-sign-up calculator for Shopify Payments fees by plan (Basic 2.9% + 30¢), with sister pages for eBay, Poshmark and Mercari marketplace fees.
 
 ## Communities & Forums
 
