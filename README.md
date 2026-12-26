@@ -47,6 +47,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Shopify App Store](https://apps.shopify.com/) — Official marketplace for Shopify apps.
 - [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing) — Email marketing automation for Shopify.
+- [LabelTrim Pro](https://labeltrim.deepfundai.com/shopify-thermal-label-crop/) — Browser-local 4×6 thermal shipping label PDF cropper and SKU pick-list generator for Shopify merchants (5 free watermark-free exports/day, zero uploads).
 
 ## Development Tools
 
