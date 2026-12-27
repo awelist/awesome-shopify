@@ -47,6 +47,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Shopify App Store](https://apps.shopify.com/) — Official marketplace for Shopify apps.
 - [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing) — Email marketing automation for Shopify.
+- [Shakbar: Barcode Tags](https://apps.shopify.com/barcode-tags) — Print price and barcode labels from products, purchase orders or transfers, on sheets or thermal rolls.
 
 ## Development Tools
 
