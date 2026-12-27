@@ -54,6 +54,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Theme Kit](https://shopify.dev/docs/themes/tools/theme-kit) — Tool for developing Shopify themes locally.
 - [Shopify Polaris](https://polaris.shopify.com/) — Shopify's design system for building Shopify apps.
 - [Variant Shift](https://github.com/vova12345678910/variant-shift-shopify-csv) — Find repeated SKUs in Shopify exports with either the SKU or Variant SKU header.
+- [CSV to Shopify Import — column mapper](https://chromewebstore.google.com/detail/obdkghgllmpfhlpincpjkfppglkdliln) — Chrome extension that maps a supplier's CSV column names onto Shopify's product-CSV columns and exports an import-ready file, locally in the browser.
 
 ## APIs & SDKs
 
