@@ -39,7 +39,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Themes & UI
 
-- [Free Shopify Elements](https://github.com/elementshubshop-cell/free-shopify-elements) — 10 free standalone Shopify Liquid UI elements with theme editor settings, MIT licensed.
+- [Free Shopify Elements](https://github.com/elementshubshop-cell/free-shopify-elements): 10 free standalone Shopify Liquid UI elements with theme editor settings, MIT licensed.
 - [Shopify Themes Marketplace](https://themes.shopify.com/) — Official marketplace for Shopify themes.
 - [Out of the Sandbox](https://outofthesandbox.com/) — Premium Shopify themes for high-performance stores.
 - [Pixel Union](https://pixelunion.net/) — Modern and customizable Shopify themes.
