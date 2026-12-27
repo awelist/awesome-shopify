@@ -45,6 +45,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Apps & Plugins
 
+- [DropGuard](https://dropguard.pages.dev/) — Free Shopify theme detector, USPTO & TRO trademark checker, and 1688 profit margin and break-even ROAS calculator (Web + Chrome extension).
 - [Shopify App Store](https://apps.shopify.com/) — Official marketplace for Shopify apps.
 - [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing) — Email marketing automation for Shopify.
 
