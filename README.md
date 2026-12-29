@@ -36,6 +36,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Shopify Help Center](https://help.shopify.com/) — Official support documentation.
 - [Shopify Developer Documentation](https://shopify.dev/) — Guides and references for building on Shopify.
 - [Shopify Partner Program](https://www.shopify.com/partners) — Tools and resources for developers and agencies.
+- [PlatformDTC](https://platformdtc.com) — Hosted e-commerce platform for direct-to-consumer stores, with an MCP server for AI assistants.
 
 ## Themes & UI
 
