@@ -47,6 +47,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Development Tools
 
+- [Kartka Shopify CSV Converter](https://kartka-prom.justalpaca.chatgpt.site/en/shopify-csv-converter/) — Converts supplier spreadsheets into Shopify CSV files for new single-variant products with draft status.
 - [Shopify CLI](https://shopify.dev/docs/apps/tools/cli) — Command-line tool for Shopify development.
 - [Theme Kit](https://shopify.dev/docs/themes/tools/theme-kit) — Tool for developing Shopify themes locally.
 - [Shopify DNS Checker](https://aisellerlab.com/tools/shopify-dns-checker/) — Free DNS diagnostic tool for Shopify custom domains that checks A, AAAA, CNAME, CAA, DNSSEC, wildcard records, and Cloudflare proxy configuration against Shopify's connection requirements.
