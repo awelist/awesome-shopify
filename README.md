@@ -44,6 +44,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Shopify App Store](https://apps.shopify.com/) — Official marketplace for Shopify apps.
 - [Klaviyo](https://apps.shopify.com/klaviyo-email-marketing) — Email marketing automation for Shopify.
+- [SignalForge Returns & Exchange](https://apps.shopify.com/signalforge-returns-exchange) — Self-serve returns portal for Shopify stores that shows an in-stock size or color exchange before store credit or a refund.
 
 ## Development Tools
 
